@@ -1,0 +1,6 @@
+{
+  "name": "Petualangan Si Juara Surat Pendek",
+  "description": "Game edukasi interaktif kartun 2D belajar arti surat pendek Al-Qur'an untuk anak MI kelas 5 karya Dzaky Firmansyah.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
